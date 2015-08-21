@@ -58,4 +58,4 @@ Here is that light purple color used in the `underlay` field (the one on the lef
 
 ![](http://i.imgur.com/VavFcYm.png)
 
-Alpha is a more complicated concept. The "alpha" of a color is how transparent it is. "FF" is full opacity, you cannot see through it at all, and "00" is completely invisible. **ALPHA DOES NOT APPLY TO TEXT, ONLY TO SHAPES**.
+Alpha is a more complicated concept. The "alpha" of a color is how transparent it is. "FF" is full opacity, you cannot see through it at all, and "00" is completely invisible. **Alpha does not apply to text, only to shapes and the underlay.**.
